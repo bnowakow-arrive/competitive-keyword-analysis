@@ -30,3 +30,6 @@ types.d.ts
 
 ### Env ###
 .env
+
+### Backups ###
+backups/
